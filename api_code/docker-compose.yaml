@@ -3,11 +3,11 @@ services:
     build: .
     container_name: fastapi-app
     ports:
-      - "5000:5000"
+      - "5001:5000"
     networks:
-      - airflow_default
+      - airflow-revisit_default
     restart: unless-stopped
 
 networks:
-  airflow_default:
+  airflow-revisit_default:
     external: true

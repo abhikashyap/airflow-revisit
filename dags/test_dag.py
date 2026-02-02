@@ -4,7 +4,7 @@ from datetime import datetime
 from airflow.sdk import DAG
 from airflow.providers.standard.operators.python import PythonOperator
 
-API_URL = "http://fastapi-app:5000/getAll"   # <--- Container-to-container hostname
+API_URL = "http://fastapi-app:5001/getAll"   # <--- Container-to-container hostname
 
 def call_api_and_save(**kwargs):
     payload = {

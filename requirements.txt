@@ -1,0 +1,3 @@
+fastapi
+apache-airflow
+requests
